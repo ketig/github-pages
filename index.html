@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Pages - DevOps სესია</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-brand">🚀 GitHub Pages</a>
+            <ul class="nav-links">
+                <li><a href="#" onclick="showSection('plan')" class="active">სესიის გეგმა</a></li>
+                <li><a href="#" onclick="showSection('theory1')">რა არის GitHub Pages</a></li>
+                <li><a href="#" onclick="showSection('theory2')">HTML/CSS კონცეფცია</a></li>
+                <li><a href="#" onclick="showSection('theory3')">დომეინი (DNS)</a></li>
+                <li><a href="#" onclick="showSection('examples')">მაგალითები</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <!-- სესიის გეგმა -->
+        <section id="plan" class="section active">
+            <div class="session-plan">
+                <h2>📋 15 წუთიანი სესიის გეგმა</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <strong>0-3 წუთი:</strong> GitHub Pages-ის შესავალი და ძირითადი კონცეფციები
+                    </div>
+                    <div class="timeline-item">
+                        <strong>3-6 წუთი:</strong> HTML/CSS საიტის აწყობის პრინციპები GitHub Pages-თან
+                    </div>
+                    <div class="timeline-item">
+                        <strong>6-9 წუთი:</strong> დომეინი და DNS კონფიგურაცია
+                    </div>
+                    <div class="timeline-item">
+                        <strong>9-12 წუთი:</strong> პრაქტიკული მაგალითები და ლაივ დემო
+                    </div>
+                    <div class="timeline-item">
+                        <strong>12-15 წუთი:</strong> კითხვები, პასუხები და რჩევები
+                    </div>
+                </div>
+            </div>
+
+            <h1>GitHub Pages - DevOps სესია</h1>
+            <div class="highlight">
+                <h3>🎯 სესიის მიზნები:</h3>
+                <ul>
+                    <li>GitHub Pages-ის მუშაობის პრინციპების გააზრება</li>
+                    <li>სტატიკური საიტების განთავსების ტექნიკის ათვისება</li>
+                    <li>დომეინის კონფიგურაციის ცოდნა</li>
+                    <li>პრაქტიკული გამოცდილების მიღება</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- თეორია 1 -->
+        <section id="theory1" class="section">
+            <h1>რა არის GitHub Pages და როგორ მუშაობს</h1>
+
+            <h2>🌐 GitHub Pages-ის ძირითადი კონცეფცია</h2>
+            <p><strong>GitHub Pages</strong> არის GitHub-ის უფასო სერვისი, რომელიც საშუალებას გაძლევთ განათავსოთ
+                სტატიკური ვებსაიტები პირდაპირ თქვენი GitHub რეპოზიტორიიდან.</p>
+
+            <div class="highlight">
+                <h3>🔧 როგორ მუშაობს:</h3>
+                <ul>
+                    <li><strong>რეპოზიტორი:</strong> თქვენი HTML/CSS/JS ფაილები ინახება GitHub რეპოზიტორიაში</li>
+                    <li><strong>ბილდი:</strong> GitHub Pages ავტომატურად აწყობს (build) თქვენს საიტს</li>
+                    <li><strong>განთავსება:</strong> საიტი ხელმისაწვდომი ხდება გლობალურად</li>
+                    <li><strong>HTTPS:</strong> ავტომატური SSL სერტიფიკატი უსაფრთხოებისთვის</li>
+                </ul>
+            </div>
+
+            <h3>📁 სამი ტიპის GitHub Pages:</h3>
+            <div class="steps">
+                <div class="step">
+                    <strong>User/Organization Pages:</strong> username.github.io
+                    <br>გამოიყენება პირადი ან ორგანიზაციის მთავარი საიტისთვის
+                </div>
+                <div class="step">
+                    <strong>Project Pages:</strong> username.github.io/repository-name
+                    <br>კონკრეტული პროექტის დოკუმენტაციისთვის
+                </div>
+                <div class="step">
+                    <strong>Custom Domain:</strong> yoursite.com
+                    <br>პირადი დომეინის გამოყენება
+                </div>
+            </div>
+
+            <div class="example-card">
+                <h3>🎯 GitHub Pages-ის უპირატესობები:</h3>
+                <ul>
+                    <li>✅ უფასო ჰოსტინგი</li>
+                    <li>✅ ავტომატური განახლება git push-ის შემდეგ</li>
+                    <li>✅ Jekyll-ის მხარდაჭერა</li>
+                    <li>✅ CDN-ით სწრაფი მუშაობა</li>
+                    <li>✅ Version control ინტეგრაცია</li>
+                </ul>
+            </div>
+
+            <div class="code-block" data-lang="workflow">
+                Developer → Git Push → GitHub → Build → Deploy → Live Site
+                ↑ ↓
+                └──── Version Control ←─── Automatic ←────────┘
+            </div>
+        </section>
+
+        <!-- თეორია 2 -->
+        <section id="theory2" class="section">
+            <h1>GitHub Pages-ის კონცეფცია მარტივი HTML/CSS საიტისთვის</h1>
+
+            <h2>📝 ძირითადი სტრუქტურა</h2>
+            <p>GitHub Pages ყველაზე კარგად მუშაობს სტატიკურ საიტებთან - HTML, CSS და JavaScript ფაილებთან.</p>
+
+            <h3>📂 პროექტის სტრუქტურა:</h3>
+            <div class="code-block" data-lang="structure">
+                my-github-pages-site/
+                ├── index.html # მთავარი გვერდი
+                ├── style.css # CSS სტილები
+                ├── script.js # JavaScript ლოგიკა
+                ├── images/ # სურათების ფოლდერი
+                │ ├── logo.png
+                │ └── banner.jpg
+                ├── pages/ # დამატებითი გვერდები
+                │ ├── about.html
+                │ └── contact.html
+                └── README.md # პროექტის აღწერა
+            </div>
+
+            <h3>🎨 ძირითადი HTML შაბლონი:</h3>
+            <div class="code-block" data-lang="html">
+                &lt;!DOCTYPE html&gt;
+                &lt;html lang="ka"&gt;
+                &lt;head&gt;
+                &lt;meta charset="UTF-8"&gt;
+                &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                &lt;title&gt;ჩემი საიტი&lt;/title&gt;
+                &lt;link rel="stylesheet" href="style.css"&gt;
+                &lt;/head&gt;
+                &lt;body&gt;
+                &lt;header&gt;
+                &lt;h1&gt;მარშვენი მთავარი სათაური&lt;/h1&gt;
+                &lt;nav&gt;
+                &lt;a href="index.html"&gt;მთავარი&lt;/a&gt;
+                &lt;a href="pages/about.html"&gt;ჩვენ შესახებ&lt;/a&gt;
+                &lt;/nav&gt;
+                &lt;/header&gt;
+
+                &lt;main&gt;
+                &lt;p&gt;კეთილი იყოს თქვენი მობრძანება!&lt;/p&gt;
+                &lt;/main&gt;
+
+                &lt;script src="script.js"&gt;&lt;/script&gt;
+                &lt;/body&gt;
+                &lt;/html&gt;
+            </div>
+
+            <div class="highlight">
+                <h3>⚡ GitHub Pages-ის ფუნქციები:</h3>
+                <ul>
+                    <li><strong>Jekyll მხარდაჭერა:</strong> Markdown ფაილები ავტომატურად გარდაიქმნება HTML-ად</li>
+                    <li><strong>Themes:</strong> მზა თემების გამოყენება Jekyll-ით</li>
+                    <li><strong>Custom 404:</strong> საკუთარი 404.html გვერდი</li>
+                    <li><strong>Relative URLs:</strong> ფაილების სწორი მისამართები</li>
+                </ul>
+            </div>
+
+            <div class="example-card">
+                <h3>🚀 განთავსების ნაბიჯები:</h3>
+                <ol>
+                    <li>შექმენით GitHub რეპოზიტორი</li>
+                    <li>ატვირთეთ HTML/CSS ფაილები</li>
+                    <li>Settings → Pages → Source: Deploy from branch</li>
+                    <li>აირჩიეთ main ბრენჩი</li>
+                    <li>საიტი ხელმისაწვდომია username.github.io/repo-name მისამართზე</li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- თეორია 3 -->
+        <section id="theory3" class="section">
+            <h1>დომეინი (DNS) და GitHub Pages</h1>
+
+            <h2>🌍 DNS და დომეინის კონცეფცია</h2>
+            <p><strong>DNS (Domain Name System)</strong> არის ინტერნეტის "ტელეფონის წიგნი", რომელიც დომეინის სახელებს
+                აკავშირებს IP მისამართებთან.</p>
+
+            <div class="highlight">
+                <h3>🔄 როგორ მუშაობს DNS:</h3>
+                <p>example.com → DNS Server → 192.168.1.1 → GitHub Pages Server</p>
+            </div>
+
+            <h3>⚙️ Custom Domain კონფიგურაცია:</h3>
+            <div class="steps">
+                <div class="step">
+                    <strong>დომეინის შეძენა:</strong> Namecheap, GoDaddy, ან სხვა რეგისტრარი
+                </div>
+                <div class="step">
+                    <strong>DNS Records კონფიგურაცია:</strong>
+                    <div class="code-block" data-lang="dns">
+                        # A Records (Apex Domain)
+                        @ → 185.199.108.153
+                        @ → 185.199.109.153
+                        @ → 185.199.110.153
+                        @ → 185.199.111.153
+
+                        # CNAME Record (Subdomain)
+                        www → username.github.io
+                    </div>
+                </div>
+                <div class="step">
+                    <strong>GitHub Pages Settings:</strong> Custom domain ველში მიუთითეთ თქვენი დომეინი
+                </div>
+                <div class="step">
+                    <strong>CNAME ფაილი:</strong> რეპოზიტორიის root-ში შექმენით CNAME ფაილი
+                    <div class="code-block" data-lang="text">
+                        example.com
+                    </div>
+                </div>
+            </div>
+
+            <div class="example-card">
+                <h3>🔒 HTTPS და SSL სერტიფიკატი:</h3>
+                <ul>
+                    <li>GitHub Pages ავტომატურად უზრუნველყოფს SSL სერტიფიკატს</li>
+                    <li>Let's Encrypt-ის ტექნოლოგია გამოიყენება</li>
+                    <li>"Enforce HTTPS" ჩართვა რეკომენდირებულია</li>
+                    <li>24-48 საათი სჭირდება სერტიფიკატის გამოშვებას</li>
+                </ul>
+            </div>
+
+            <h3>🛠️ DNS პრობლემების დიაგნოსტიკა:</h3>
+            <div class="code-block" data-lang="bash">
+                # DNS ინფორმაციის შემოწმება
+                dig example.com
+
+                # GitHub Pages კავშირის შემოწმება
+                nslookup example.com
+
+                # DNS cache-ის გასუფთავება
+                ipconfig /flushdns # Windows
+                sudo dscacheutil -flushcache # macOS
+            </div>
+
+            <div class="highlight">
+                <h3>⚠️ მნიშვნელოვანი რჩევები:</h3>
+                <ul>
+                    <li>DNS ცვლილებები 24-48 საათ შეიძლება გავრცელდეს (propagation)</li>
+                    <li>subdomain (www) უფრო სწრაფად კონფიგურირდება apex domain-ზე (example.com)</li>
+                    <li>CNAME ფაილის სწორი ფორმატი კრიტიკული მნიშვნელობისაა</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- მაგალითები -->
+        <section id="examples" class="section">
+            <h1>პრაქტიკული მაგალითები</h1>
+
+            <h2>🎨 მაგალითი 1: პირადი პორტფოლიო საიტი</h2>
+            <div class="example-card">
+                <h3>HTML სტრუქტურა:</h3>
+                <div class="code-block" data-lang="html">
+                    &lt;!DOCTYPE html&gt;
+                    &lt;html lang="ka"&gt;
+                    &lt;head&gt;
+                    &lt;meta charset="UTF-8"&gt;
+                    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                    &lt;title&gt;გიორგი გელაშვილი - დეველოპერი&lt;/title&gt;
+                    &lt;link rel="stylesheet" href="portfolio.css"&gt;
+                    &lt;/head&gt;
+                    &lt;body&gt;
+                    &lt;header class="hero"&gt;
+                    &lt;div class="container"&gt;
+                    &lt;h1&gt;გიორგი გელაშვილი&lt;/h1&gt;
+                    &lt;p&gt;Full-Stack დეველოპერი&lt;/p&gt;
+                    &lt;button class="cta-btn"&gt;ჩემი რეზიუმე&lt;/button&gt;
+                    &lt;/div&gt;
+                    &lt;/header&gt;
+
+                    &lt;section class="projects"&gt;
+                    &lt;h2&gt;ჩემი პროექტები&lt;/h2&gt;
+                    &lt;div class="project-grid"&gt;
+                    &lt;div class="project-card"&gt;
+                    &lt;h3&gt;E-commerce საიტი&lt;/h3&gt;
+                    &lt;p&gt;React და Node.js გამოყენებით&lt;/p&gt;
+                    &lt;/div&gt;
+                    &lt;/div&gt;
+                    &lt;/section&gt;
+                    &lt;/body&gt;
+                    &lt;/html&gt;
+                </div>
+
+                <h3>CSS სტაილები:</h3>
+                <div class="code-block" data-lang="css">
+                    * {
+                    margin: 0;
+                    padding: 0;
+                    box-sizing: border-box;
+                    }
+
+                    .hero {
+                    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                    color: white;
+                    height: 100vh;
+                    display: flex;
+                    align-items: center;
+                    text-align: center;
+                    }
+
+                    .container {
+                    max-width: 1200px;
+                    margin: 0 auto;
+                    padding: 2rem;
+                    }
+
+                    .cta-btn {
+                    background: #ff6b6b;
+                    color: white;
+                    padding: 1rem 2rem;
+                    border: none;
+                    border-radius: 25px;
+                    cursor: pointer;
+                    font-size: 1.1rem;
+                    transition: transform 0.3s ease;
+                    }
+
+                    .cta-btn:hover {
+                    transform: translateY(-3px);
+                    }
+
+                    .project-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                    gap: 2rem;
+                    margin-top: 2rem;
+                    }
+
+                    .project-card {
+                    background: white;
+                    padding: 2rem;
+                    border-radius: 10px;
+                    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+                    }
+                </div>
+            </div>
+
+            <h2>📊 მაგალითი 2: ბიზნეს საიტი</h2>
+            <div class="example-card">
+                <h3>Repository სტრუქტურა:</h3>
+                <div class="code-block" data-lang="structure">
+                    business-site/
+                    ├── index.html
+                    ├── about.html
+                    ├── services.html
+                    ├── contact.html
+                    ├── css/
+                    │ └── main.css
+                    ├── js/
+                    │ └── app.js
+                    ├── images/
+                    │ ├── hero-bg.jpg
+                    │ └── logo.png
+                    ├── CNAME # Custom domain
+                    └── _config.yml # Jekyll კონფიგურაცია
+                </div>
+
+                <h3>CNAME ფაილის მაგალითი:</h3>
+                <div class="code-block" data-lang="text">
+                    mybusiness.ge
+                </div>
+
+                <h3>Jekyll _config.yml:</h3>
+                <div class="code-block" data-lang="yaml">
+                    title: ჩემი ბიზნესი
+                    description: პროფესიონალური სერვისები საქართველოში
+                    baseurl: ""
+                    url: "https://mybusiness.ge"
+
+                    # Build settings
+                    markdown: kramdown
+                    highlighter: rouge
+                    plugins:
+                    - jekyll-feed
+                    - jekyll-sitemap
+                </div>
+            </div>
+
+            <h2>🚀 მაგალითი 3: ბრძანებების ნაკრები განთავსებისთვის</h2>
+            <div class="example-card">
+                <h3>Git Commands:</h3>
+                <div class="code-block" data-lang="bash">
+                    # რეპოზიტორიის კლონირება
+                    git clone https://github.com/username/my-site.git
+                    cd my-site
+
+                    # ფაილების დამატება
+                    git add .
+                    git commit -m "საიტის პირველი ვერსია"
+                    git push origin main
+
+                    # GitHub Pages-ის გააქტიურება (ვებ გვერდიდან)
+                    # Settings → Pages → Source: Deploy from branch → main
+
+                    # Custom domain-ის დამატება
+                    echo "mydomain.com" > CNAME
+                    git add CNAME
+                    git commit -m "დამატებულია custom domain"
+                    git push origin main
+                </div>
+
+                <h3>Workflow მაგალითი (GitHub Actions):</h3>
+                <div class="code-block" data-lang="yaml">
+                    name: Build and Deploy
+                    on:
+                    push:
+                    branches: [ main ]
+
+                    jobs:
+                    build-and-deploy:
+                    runs-on: ubuntu-latest
+                    steps:
+                    - uses: actions/checkout@v2
+
+                    - name: Setup Node
+                    uses: actions/setup-node@v2
+                    with:
+                    node-version: '16'
+
+                    - name: Install and Build
+                    run: |
+                    npm install
+                    npm run build
+
+                    - name: Deploy
+                    uses: peaceiris/actions-gh-pages@v3
+                    with:
+                    github_token: ${{ secrets.GITHUB_TOKEN }}
+                    publish_dir: ./build
+                </div>
+            </div>
+
+            <div class="highlight">
+                <h3>💡 საუკეთესო პრაქტიკები:</h3>
+                <ul>
+                    <li><strong>Responsive Design:</strong> მობილურზე ადაპტირებული დიზაინი</li>
+                    <li><strong>SEO Optimization:</strong> meta ტეგები და სემანტიკური HTML</li>
+                    <li><strong>Performance:</strong> სურათების ოპტიმიზაცია და CSS minification</li>
+                    <li><strong>Analytics:</strong> Google Analytics-ის ინტეგრაცია</li>
+                    <li><strong>Backup:</strong> კოდის რეგულარული backup-ები</li>
+                </ul>
+            </div>
+
+            <div class="demo-site">
+                <h3>🎯 ლაივ დემო: მინი საიტი</h3>
+                <button class="btn" onclick="generateDemo()">დემო საიტის გენერირება</button>
+                <div id="demo-container" style="display:none; margin-top: 1rem;">
+                    <iframe id="demo-frame"></iframe>
+                </div>
+            </div>
+
+            <h2>🔧 რეალური პროექტის მაგალითი</h2>
+            <div class="example-card">
+                <h3>მარტივი Blog საიტი Jekyll-ით:</h3>
+                <div class="code-block" data-lang="html">
+                    ---
+                    layout: default
+                    title: ჩემი ბლოგი
+                    ---
+
+                    &lt;div class="blog-container"&gt;
+                    &lt;header class="blog-header"&gt;
+                    &lt;h1&gt;{{ site.title }}&lt;/h1&gt;
+                    &lt;p&gt;{{ site.description }}&lt;/p&gt;
+                    &lt;/header&gt;
+
+                    &lt;main class="posts"&gt;
+                    {% for post in site.posts %}
+                    &lt;article class="post-preview"&gt;
+                    &lt;h2&gt;&lt;a href="{{ post.url }}"&gt;{{ post.title }}&lt;/a&gt;&lt;/h2&gt;
+                    &lt;p class="post-meta"&gt;{{ post.date | date: "%B %d, %Y" }}&lt;/p&gt;
+                    &lt;p&gt;{{ post.excerpt }}&lt;/p&gt;
+                    &lt;/article&gt;
+                    {% endfor %}
+                    &lt;/main&gt;
+                    &lt;/div&gt;
+                </div>
+
+                <h3>Post მაგალითი (_posts/2024-01-15-my-first-post.md):</h3>
+                <div class="code-block" data-lang="markdown">
+                    ---
+                    layout: post
+                    title: "ჩემი პირველი პოსტი"
+                    date: 2024-01-15 10:00:00 +0400
+                    categories: web development
+                    ---
+
+                    # მარშვენი სათაური
+
+                    ეს არის ჩემი პირველი ბლოგ პოსტი GitHub Pages-ზე!
+
+                    ## რატომ აირჩიე GitHub Pages?
+
+                    - უფასოა ✅
+                    - მარტივი განთავსებაა ✅
+                    - Git integration ✅
+
+                    ```javascript
+                    console.log("Hello, GitHub Pages!");
+                    ```
+
+                    [ბლოგის მთავარ გვერდზე დაბრუნება](/)
+                </div>
+            </div>
+
+            <h2>📱 რესპონსიული დიზაინის მაგალითი</h2>
+            <div class="example-card">
+                <div class="code-block" data-lang="css">
+                    /* მობილურზე ადაპტირებული სტაილები */
+                    @media screen and (max-width: 768px) {
+                    .hero {
+                    height: 80vh;
+                    padding: 1rem;
+                    }
+
+                    .hero h1 {
+                    font-size: 2rem;
+                    }
+
+                    .project-grid {
+                    grid-template-columns: 1fr;
+                    gap: 1rem;
+                    }
+
+                    .nav-links {
+                    flex-direction: column;
+                    gap: 0.5rem;
+                    }
+                    }
+
+                    /* ტაბლეტზე ადაპტირებული სტაილები */
+                    @media screen and (min-width: 769px) and (max-width: 1024px) {
+                    .project-grid {
+                    grid-template-columns: repeat(2, 1fr);
+                    }
+
+                    .container {
+                    padding: 1.5rem;
+                    }
+                    }
+
+                    /* დექსტოპზე სრული ფუნქციონალი */
+                    @media screen and (min-width: 1025px) {
+                    .hero {
+                    background-attachment: fixed;
+                    }
+
+                    .project-card:hover {
+                    transform: translateY(-5px);
+                    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+                    }
+                    }
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
